@@ -1,5 +1,7 @@
 # hzlmaminirinarh-pwa-reader
 
+[[https://img.shields.io/npm/v/hzlmaminirinarh-pwa-reader]](https://www.npmjs.com/package/hzlmaminirinarh-pwa-reader) [[https://zenodo.org/badge/DOI/10.5281/zenodo.25186054.svg]](https://doi.org/10.5281/zenodo.25186054)
+
 Modules ES natifs (zéro dépendance, sans bundler) pour liseuses PWA :
 
 - `tts.js` : lecture vocale `speechSynthesis` + mode enchaîné `🔁` (sans `Wake Lock`).
