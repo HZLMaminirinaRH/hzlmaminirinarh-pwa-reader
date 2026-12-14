@@ -1,0 +1,19 @@
+{
+  "title": "hzlmaminirinarh-pwa-reader",
+  "upload_type": "software",
+  "license": "Apache-2.0",
+  "description": "Modules ES sans dépendance pour liseuse PWA : lecture vocale (speechSynthesis), zoom tactile, favoris hors ligne et Service Worker hybride.",
+  "creators": [
+    {
+      "name": "HZLMaminirinaRH",
+      "orcid": "0009-0009-2048-2688"
+    }
+  ],
+  "keywords": [
+    "pwa",
+    "speechsynthesis",
+    "pinch-zoom",
+    "service-worker",
+    "esm"
+  ]
+}

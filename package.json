@@ -1,0 +1,37 @@
+{
+  "name": "hzlmaminirinarh-pwa-reader",
+  "version": "0.1.0",
+  "description": "Modules ES sans dépendance pour liseuse PWA : lecture vocale (speechSynthesis), zoom tactile, favoris hors ligne et Service Worker hybride.",
+  "type": "module",
+  "main": "./src/index.js",
+  "exports": {
+    ".": "./src/index.js",
+    "./tts": "./src/tts.js",
+    "./pinch-zoom": "./src/pinch-zoom.js",
+    "./favorites": "./src/favorites.js",
+    "./sw-hybrid": "./src/sw-hybrid.js"
+  },
+  "files": [
+    "src/",
+    "README.md",
+    "LICENSE",
+    "CITATION.cff"
+  ],
+  "scripts": {
+    "test": "node --test tests/*.test.mjs"
+  },
+  "keywords": [
+    "pwa",
+    "tts",
+    "speechsynthesis",
+    "pinch-zoom",
+    "service-worker",
+    "esm"
+  ],
+  "author": "HZLMaminirinaRH <hzlmaminirinarh@duck.com>",
+  "license": "Apache-2.0",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/HZLMaminirinaRH/hzlmaminirinarh-pwa-reader.git"
+  }
+}
