@@ -1,6 +1,6 @@
 {
   "name": "hzlmaminirinarh-pwa-reader",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "description": "Modules ES sans dépendance pour liseuse PWA : lecture vocale (speechSynthesis), zoom tactile, favoris hors ligne et Service Worker hybride.",
   "type": "module",
   "main": "./src/index.js",

@@ -19,6 +19,6 @@ npm install hzlmaminirinarh-pwa-reader
 
 ```html
 <script type="module">
-  import { initTts, initPinchZoom, initFavorites } from "https://cdn.jsdelivr.net/npm/hzlmaminirinarh-pwa-reader@0.1.1/src/index.js";
+  import { initTts, initPinchZoom, initFavorites } from "https://cdn.jsdelivr.net/npm/hzlmaminirinarh-pwa-reader@0.1.2/src/index.js";
 </script>
 ```
